@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>2027台灣尾牙報名表</title>
   <!-- 載入 Tailwind CSS -->
-  <script src="https://script.google.com/macros/s/AKfycbwa1uXMukl90RP6qaYehCEy4e8hZjjlMk0nKgGTqdDKQtzDK3PbNFE4bZtAD1bHGoo/exec"></script>
+  <script src="<!-- 載入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>"></script>
   <!-- 載入 Noto Sans TC、Noto Serif TC 與 Inter 字體 -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -388,7 +389,7 @@
      * 若保留空字串 ""，網頁會自動進入「預覽測試模式」模擬送出成功。
      * =========================================================================
      */
-    const GAS_URL = "";
+    const GAS_URL = "https://script.google.com/macros/s/AKfycbwa1uXMukl90RP6qaYehCEy4e8hZjjlMk0nKgGTqdDKQtzDK3PbNFE4bZtAD1bHGoo/exec";
 
     // 廠別清單
     const FACTORIES = [
@@ -926,15 +927,18 @@
           ? "留守（家人參加）"
           : state.status;
 
-      return {
+     return {
         timestamp,
         factory: state.factory,
+        plant: state.factory,
         employeeName: empName,
         status: statusLabel,
         adults,
+        attendees: adults,
         childSeats
       };
     }
+
 
     /**
      * 送出表單
