@@ -108,8 +108,23 @@
         </div>
       </div>
 
-      <!-- 下半部：活動資訊明細 -->
-      <div class="p-5 sm:p-6 bg-gradient-to-b from-[#FFFDF9] to-white space-y-3.5 text-sm sm:text-base">
+<!-- 下半部：活動資訊明細 -->
+      <div class="relative p-5 sm:p-6 bg-gradient-to-b from-[#FFFDF9] to-white space-y-3.5 text-sm sm:text-base">
+        
+        <!-- 報名截止日期（電腦版固定在右側紅框處，手機版自動排在上方） -->
+        <div class="sm:absolute sm:right-6 sm:top-10 rounded-xl bg-[#FEF2F2] border border-[#FCA5A5] px-4 py-3 text-left sm:text-center shadow-2xs">
+          <div class="text-xs font-medium text-[#991B1B] flex items-center sm:justify-center gap-1">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>報名截止日期</span>
+          </div>
+          <!-- 👇 這裡改成你的實際截止日期 -->
+          <div class="text-base sm:text-lg font-bold text-[#B91C1C] mt-0.5 tracking-wide">
+            2027/1/05 (二)
+          </div>
+        </div>
+
         <!-- 時間 -->
         <div class="flex items-start gap-3">
           <div class="w-8 h-8 rounded-lg bg-[#FEF2F2] text-[#B91C1C] flex items-center justify-center shrink-0 mt-0.5">
